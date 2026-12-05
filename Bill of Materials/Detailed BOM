@@ -1,0 +1,107 @@
+# Bill of Materials (BOM)
+## Sign Language to Text and Voice Conversion Using Flex Sensors and Arduino Uno
+
+### 1. Project Information
+
+| Parameter | Details |
+|---|---|
+| Project Name | Sign Language to Text and Voice Conversion |
+| Microcontroller | Arduino Uno (ATmega328P) |
+| Input Sensors | 4 Resistive Flex Sensors |
+| Audio Module | DFPlayer Mini |
+| Audio Output | 3W / 8Ω Speaker |
+| Gesture Recognition | 4-bit Binary Logic |
+| Power Source | USB 5V |
+
+### 2. Bill of Materials
+
+| S.No | Component Name | Specification | Quantity | Purpose |
+|---:|---|---|---:|---|
+| 1 | Arduino Uno | ATmega328P, 5V | 1 | Main microcontroller |
+| 2 | Flex Sensor | Resistive bend sensor | 4 | Detect finger movements |
+| 3 | Resistor | 10 kΩ | 4 | Flex sensor voltage divider circuits |
+| 4 | Resistor | 1 kΩ | 1 | DFPlayer Mini RX line protection |
+| 5 | DFPlayer Mini | Serial MP3 decoder module | 1 | Audio playback control |
+| 6 | MicroSD Card | 512 MB, FAT32 | 1 | Stores prerecorded MP3 files |
+| 7 | Mini Speaker | 3W / 8Ω | 1 | Voice message output |
+| 8 | Wearable Glove | Fabric glove | 1 | Mounting flex sensors |
+| 9 | Breadboard | Standard prototyping board | 1 | Circuit assembly |
+| 10 | Jumper Wires | Male-to-male / male-to-female | As required | Electrical connections |
+| 11 | USB Cable | Arduino-compatible USB cable | 1 | Programming and power supply |
+
+### 3. Component Functional Description
+
+**Arduino Uno:** Processes the analog signals from four flex sensors, recognizes predefined finger combinations, and controls the audio module.
+
+**Flex Sensors:** Detect finger bending through resistance variation.
+
+**10 kΩ Resistors:** Form individual voltage divider circuits to convert resistance changes into measurable analog voltage signals.
+
+**1 kΩ Resistor:** Provides series resistance between Arduino TX and DFPlayer RX.
+
+**DFPlayer Mini:** Receives serial commands from Arduino and plays the selected prerecorded audio track.
+
+**MicroSD Card:** Stores eight predefined voice messages in MP3 format.
+
+**Speaker:** Converts the audio signal from DFPlayer Mini into audible voice output.
+
+**Wearable Glove:** Provides a mounting platform for the flex sensors.
+
+### 4. Audio Resource Requirements
+
+| S.No | Audio File | Voice Message |
+|---:|---|---|
+| 1 | 0001.mp3 | HI |
+| 2 | 0002.mp3 | THANK YOU |
+| 3 | 0003.mp3 | GOOD MORNING |
+| 4 | 0004.mp3 | YES |
+| 5 | 0005.mp3 | NO |
+| 6 | 0006.mp3 | PLEASE HELP ME |
+| 7 | 0007.mp3 | GOOD EVENING |
+| 8 | 0008.mp3 | GOOD NIGHT |
+
+### 5. Power and Interface Requirements
+
+| Module | Operating / Interface Details |
+|---|---|
+| Arduino Uno | 5V operating logic |
+| Flex Sensors | Analog voltage divider interface |
+| DFPlayer Mini | Serial communication using SoftwareSerial |
+| MicroSD Card | FAT32 file system |
+| Speaker | Connected across SPK1 and SPK2 |
+| USB | Programming and power supply |
+
+### 6. Cost Estimation
+
+Actual component prices depend on the supplier and purchase date.
+
+| S.No | Component | Quantity | Unit Price (₹) | Total (₹) |
+|---:|---|---:|---:|---:|
+| 1 | Arduino Uno | 1 | — | — |
+| 2 | Flex Sensors | 4 | — | — |
+| 3 | 10 kΩ Resistors | 4 | — | — |
+| 4 | 1 kΩ Resistor | 1 | — | — |
+| 5 | DFPlayer Mini | 1 | — | — |
+| 6 | MicroSD Card | 1 | — | — |
+| 7 | Speaker | 1 | — | — |
+| 8 | Wearable Glove | 1 | — | — |
+| 9 | Breadboard | 1 | — | — |
+| 10 | Jumper Wires | As required | — | — |
+| 11 | USB Cable | 1 | — | — |
+| | **Grand Total** | | | **To be calculated** |
+
+### 7. Remarks
+
+- Four flex sensors are used in the current prototype.
+- Each sensor requires an individual 10 kΩ resistor.
+- The 1 kΩ resistor is connected in series between Arduino TX and DFPlayer RX.
+- The current implementation uses eight predefined gesture combinations.
+- OLED display and fifth flex sensor are considered future enhancements and are not included in this BOM.
+
+---
+
+**Document Type:** Bill of Materials (BOM)
+
+**Project Category:** Embedded Systems and Assistive Technology
+
+**Controller:** Arduino Uno (ATmega328P)
